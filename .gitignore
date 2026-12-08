@@ -1,0 +1,20 @@
+# Локальный реестр материалов с ограниченным распространением.
+/sources/proprietary.txt
+
+# Исходные учебные PDF (нет сведений о разрешении на распространение).
+/sources/local/diffgem-S-2024new.pdf
+/sources/local/diffgeom-vopr19.pdf
+/sources/local/shelepin-diffgeоm-lec.pdf
+/sources/local/tip_diffgeom-20a-format.pdf
+
+# Копии и производные материалы этих источников.
+/sources/_cache/SRC-001/
+/sources/_cache/SRC-002/
+/sources/_cache/SRC-003/
+/sources/_cache/SRC-004/
+
+.DS_Store
+
+# Локальные заметки по предмету.
+/sources/local/index.txt
+/sources/_cache/SRC-005/
